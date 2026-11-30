@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<cust_features>
+    <cust_feature>
+        <bool name="thermal_new_scenario_enabled">false</bool>
+        <bool name="persist.vendor.bluetooth.offload.lhdc.supported">true</bool>
+        <integer name="mtk_legacy_sar_type">3</integer>
+        <integer name="config_wifi_sar_pattern">5</integer>
+        <bool name="input_scroller_optimization_power_support">true</bool>
+        <bool name="config_supported_aon_devices">true</bool>
+        <string-array name="miui_mtk_perf_boost_config">
+            <item>0x00400000</item>
+            <item>1000000</item>
+            <item>0x00400100</item>
+            <item>1000000</item>
+            <item>0x00c00000</item>
+            <item>39</item>
+        </string-array>
+        <bool name="input_scroller_optimization_normal_support">true</bool>
+    </cust_feature>
+</cust_features>
